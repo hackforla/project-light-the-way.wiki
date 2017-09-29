@@ -1,5 +1,10 @@
 # Testing
-## Commands
+
+### Dev Test
+```
+$ grunt lint
+```
+<!--- ## Commands
 ### Full Test
 ```bash
 $ npm test
@@ -14,4 +19,4 @@ $ npm test
 ### [csslint](https://github.com/gruntjs/grunt-contrib-csslint)
 
 ## Unit Testing
- ### Server - Mocha
+ ### Server - Mocha --->
