@@ -4,6 +4,9 @@
 ```
 $ grunt lint
 ```
+
+_Additional Tests coming soon see [issue #6](https://github.com/light-the-way/website/issues/6)_
+
 <!--- ## Commands
 ### Full Test
 ```bash
